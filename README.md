@@ -17,6 +17,7 @@ Full record for the person. Focused proof for the reader.
 - [beecome-career-record-demo](https://github.com/c00mbs/beecome-career-record-demo) — fictional Career Record demo: Discover · Identify · Expand · Move
 - [withME-public](https://github.com/c00mbs/withME-public) — user-owned, encrypted, local-first memory for AI assistants
 - [verified-jobs-pipeline](https://github.com/c00mbs/verified-jobs-pipeline) — employer-source job verification model, weekly re-checks
+- [lobby-lens](https://github.com/c00mbs/lobby-lens) — who pays politicians: evidence-graded analysis over public lobbying and campaign-finance filings, receipts and limits beside every answer
 
 ## Background
 Operations leadership across multi-site retail and food service, now building
