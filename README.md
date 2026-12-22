@@ -1,7 +1,6 @@
 # Stephanie Coombs
 
 **Founder & CEO, Beecome — Career Record**
-CPRW · CERW · CPCC · PARWCC
 
 Beecome helps people build a free Career Record of their work, skills, and
 proof — then generate an executive presentation when they pursue a role.
